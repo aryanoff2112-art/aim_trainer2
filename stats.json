@@ -1,0 +1,35 @@
+{
+  "high_scores": {
+    "Survival:Normal": 72
+  },
+  "best_precision": 72.0,
+  "best_target_accuracy": 72.0,
+  "best_speed": 1.17,
+  "best_reaction_ms": 1654,
+  "best_combo": 13,
+  "total_hits": 18,
+  "total_clicks": 25,
+  "total_play_time": 15.3,
+  "games_played": 1,
+  "achievements": [
+    "first_blood"
+  ],
+  "sessions": [
+    {
+      "mode": "Survival",
+      "difficulty": "Normal",
+      "score": 72,
+      "hits": 18,
+      "clicks": 25,
+      "misses": 7,
+      "precision": 72.0,
+      "target_accuracy": 72.0,
+      "speed": 1.17,
+      "avg_reaction_ms": 3230,
+      "best_reaction_ms": 1654,
+      "combo": 13,
+      "duration": 15.3,
+      "date": "2026-12-16 18:56"
+    }
+  ]
+}
