@@ -31,7 +31,7 @@ weak-area recommendation — all in pure Python.
 ## Installation
 
 ```bash
-git clone <https://github.com/aryanoff2112-art/aim_trainer>
+git clone <https://github.com/aryanoff2112-art/aim_trainer2>
 cd aim_trainer
 pip install -r requirements.txt
 python main.py
